@@ -4,9 +4,9 @@
   "itens": [
     {
       "path": "auditoria.html",
-      "nome": "Multi-Projetos PWA — Maikon Caldeira",
+      "nome": "Auditoria",
       "desc": "",
-      "on": true,
+      "on": false,
       "icone": "icons/icon-192.png"
     },
     {

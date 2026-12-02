@@ -1,12 +1,22 @@
-// service-worker.js — gerado pelo Mini SK em 02/12/2026, 05:57:37
+// service-worker.js — gerado pelo Mini SK em 02/12/2026, 06:05:49
 // Não precisa mexer: ele guarda sozinho o que o app usa.
 const PREFIXO = 'sk-assistente-q-';
-const CACHE = PREFIXO + 'mx5w7jq0';
+const CACHE = PREFIXO + 'mx5wi318';
 // Lista feita automaticamente (para funcionar sem internet logo após instalar)
 const GUARDAR = [
   "./",
   "./_redirects",
   "./404.html",
+  "./android/app/build.gradle",
+  "./android/app/src/main/AndroidManifest.xml",
+  "./android/app/src/main/assets/__ponte.js",
+  "./android/app/src/main/java/app/minisk/shell/MainActivity.java",
+  "./android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+  "./android/app/src/main/res/xml/rede.xml",
+  "./android/build.gradle",
+  "./android/gradle.properties",
+  "./android/settings.gradle",
+  "./apk.config.json",
   "./assets/_commonjs-dynamic-modules-TDtrdbi3.js",
   "./assets/index-BgWec8kM.js",
   "./assets/index-C4zU3f5W.js",
@@ -18,6 +28,7 @@ const GUARDAR = [
   "./assets/ui-oIe3ZHB5.js",
   "./assets/vendor-B26YdgYl.js",
   "./auditoria.html",
+  "./electron/main.cjs",
   "./favicon.ico",
   "./favicon.svg",
   "./hub.html",
@@ -46,6 +57,9 @@ const GUARDAR = [
   "./manifest.json",
   "./manifest.webmanifest",
   "./opengraph.jpg",
+  "./package.json",
+  "./PLANO.md",
+  "./RECEITA.md",
   "./sw.js"
 ];
 
