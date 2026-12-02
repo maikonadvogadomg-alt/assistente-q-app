@@ -1,0 +1,51 @@
+{
+  "name": "assistente-q",
+  "version": "1.0.0",
+  "description": "assistente q",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7729,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikonadvogadomgalt.assistenteq.pc",
+    "productName": "assistente q",
+    "executableName": "assistente-q",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "assistente q",
+      "artifactName": "assistente-q-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "assistente-q-sem-instalar.exe"
+    }
+  }
+}
